@@ -1,0 +1,21 @@
+<Stories><List>	
+	<Story Name="Secrets18" Parent="BaseFillingStory">
+		<DisplayName>传承功法（太元造化真解）</DisplayName>
+		<Desc>[NAME]来到约定的地方，运用自身灵力查探。</Desc>
+		<Selections>
+			<li>
+				<Display>传承功法（太元造化真解）</Display>
+				<OKResult><![CDATA[	
+				
+					me:AddMsg(XT("[NAME]只觉此地灵力非常，似有命运在召唤，[NAME]赶紧坐了下来，从中领悟无上大法。"));
+					me:UnLockGong("Gong_18_None");
+					me:DropEsoteric("Gong14_EsotericaX_5");
+					            me:DropAwardItem("Item_LingStone",500);
+												
+					me:AddMsg(XT("[NAME]结束参悟，恋恋不舍的离开。"));story:FinishSecret();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

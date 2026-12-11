@@ -1,0 +1,49 @@
+<Esotericas><List>	
+	
+	<Esoterica Name="Gong14_EsotericaX_5">
+      <DisplayName>太元五符符集</DisplayName>
+      <Icon>res/Sprs/ui/icon_jichu</Icon>
+      <StarLevel>1</StarLevel>
+      <Difficulty>10</Difficulty>
+      <Desc>虽说金仙云中子的符法道统在世间早已失传，然而古代太虚剑宗曾经得到过一些传承。记录保存了一些珍贵的符图。</Desc>
+      <GLevel>Qi</GLevel>
+      <Element>None</Element>
+      <EffectDesc>解锁 符图：太元五符云箓所有符</EffectDesc>
+      <Spells>
+	  
+	   <li>Spell_WorldMapFlySpeed</li>
+	   <li>Spell_DeepPracticeSpeedSpecialCoefficient1</li>
+	    <li>Spell_MindState1</li>
+		 <li>Spell_Intelligence</li>
+		 <li>Spell_Fight</li>
+		 
+		 <li>Spell_Shield_Jin</li>
+		 <li>Spell_Shield_Mu</li>
+		 <li>Spell_Shield_Shui</li>
+		 <li>Spell_Shield_Huo</li>
+		 <li>Spell_Shield_Tu</li>
+		 
+		 <li>Spell_TongTian1</li>
+		 <li>Spell_TongTian2</li>
+		 <li>Spell_JieTian1</li>
+		 <li>Spell_TongTian3</li>
+		 
+		 <li>Spell_GodPractice1</li>
+		 <li>Spell_GodPractice2</li>
+		 <li>Spell_GodPractice3</li>
+		 <li>Spell_GodPractice4</li>
+	  
+        <li>Spell_Shield1</li>
+        <li>Spell_Shield2</li>
+        <li>Spell_FaBao1</li>
+        <li>Spell_FaBao2</li>
+        <li>Spell_FaBao3</li>
+        <li>Spell_FaBao4</li>
+        <li>Spell_FightSkill1</li>
+        <li>Spell_FightSkill2</li>
+        <li>Spell_FightSkill3</li>
+        <li>Spell_FightSkill4</li>
+      </Spells>
+    </Esoterica>
+
+</List></Esotericas>

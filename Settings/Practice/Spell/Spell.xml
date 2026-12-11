@@ -1,0 +1,28 @@
+<Spells>
+    <List>
+      
+
+        <Spell Name="Spell_Niubi7">
+            <DisplayName>丹器符</DisplayName>
+            <Desc>大幅度提高炼丹、炼器速度、成功率。</Desc>
+            <Template>Spell/main_texture_nixifu01</Template>
+            <Effects>
+	            <!--提高法宝炼制速度 -->
+			    <li Name="FabaoMake_SpeedAddV" AddV="2"/>
+				<!--提高丹药炼制速度 -->
+			    <li Name="DanMake_SpeedAddV" AddV="2"/>
+                <!-- 可以提高法宝炼制品阶。 -->
+                <li AddV="0.15" Name="FabaoMake_LingInheritRateAddV"/>	
+                <!-- 可以提高炼制法宝成功率。 -->
+                <li AddV="0.15" Name="FabaoMake_SuccessRateAddV"/>
+                <!-- 可以提高炼制丹药的成功率。 -->
+                <li AddV="0.15" Name="DanMake_SuccessRateAddV"/>
+                <!-- 可以提高炼制丹药的产量。 -->
+                <li AddV="0.2" Name="DanMake_YieldAddP"/>
+            </Effects>
+        </Spell>
+		
+		
+    </List>
+	
+</Spells>
